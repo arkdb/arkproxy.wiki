@@ -1,7 +1,7 @@
 Welcome to the arkproxy wiki!
 
 * [功能使用介绍](https://github.com/arkdb/arkproxy/wiki/功能使用介绍)
-  * [权限管理](https://github.com/arkdb/arkproxy/wiki/Arkproxy-的权限管理)
+  * [权限管理](https://github.com/arkdb/arkproxy/wiki/权限管理)
   * [智能统计](https://github.com/arkdb/arkproxy/wiki/智能统计)
   * [规则过滤与重写](https://github.com/arkdb/arkproxy/wiki/规则过滤与重写)
   * [高可用](https://github.com/arkdb/arkproxy/wiki/高可用)
